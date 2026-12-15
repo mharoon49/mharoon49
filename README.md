@@ -38,11 +38,11 @@
 <td width="65%" valign="top">
 
 <br>
-Cybersecurity student with a growing interest in cloud security, computer networks, and systems security. Currently working through Harvard's CS50x, with a focus on C programming, computer systems, and computational problem-solving.
+
+Cybersecurity student with a growing interest in cloud security, computer networks, and systems security. Currently working through **Harvard's CS50x**, with a focus on C programming, computer systems, and computational problem-solving.
 
 ## Recognition
-- Global Nominee — NASA Space Apps Challenge 2026 | Team Leader
-
+- **Global Nominee** — NASA Space Apps Challenge 2026 | Team Leader
 
 ## Technical Interests
 - Cybersecurity
