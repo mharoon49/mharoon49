@@ -8,15 +8,15 @@
 
 <br><br>
 
-  <p align="center" font="JetBrains+Mono">
-  <strong>CS Student &nbsp;•&nbsp; Web Development</strong>
-</p>
+
 
 <br>
 
   <!-- Typing SVG dynamically bounded to full width on mobile, max 750px on desktop -->
   <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=26&height=60&duration=3000&pause=900&color=ff3131&center=true&vCenter=true&width=700&lines=Learning+How+Software+Works;Bridging+Concepts+Into+Clean+Execution;Exploring+Automation+%26+Systems" alt="Typing SVG" width="100%" />
+  <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=26&duration=3000&pause=900&color=FF3131&center=true&vCenter=true&width=700&height=60&lines=Cybersecurity;Systems+%E2%80%A2+Networks+%E2%80%A2+Security;Building+toward+Cloud+Security" alt="Cybersecurity, systems, networks, and cloud security" width="700">
+</p>
 </a>
 
 <br>
@@ -37,19 +37,21 @@
 <tr>
 <td width="65%" valign="top">
 
-
-Focused on core computer science and problem-solving through **Harvard’s CS50**. Currently working with **C, HTML, and CSS** to turn programming concepts into practical, working projects.
-
-My academic interests include:
-- 🌐 Web development 
-- 📚 Algorithms & data structures  
-- 🧠 Programming logic & analytical thinking 
-
 <br>
+Cybersecurity student with a growing interest in cloud security, computer networks, and systems security. Currently working through Harvard's CS50x, with a focus on C programming, computer systems, and computational problem-solving.
 
-**📌 Current Focus**
+## Recognition
+- Global Nominee — NASA Space Apps Challenge 2026 | Team Leader
 
-`C` • `HTML` • `CSS` • `CS50`
+
+## Technical Interests
+- Cybersecurity
+- Cloud Security
+- Computer Networking
+- Linux & Operating Systems
+- Computer Systems & Programming
+
+ <br>
 
 </td>
 
@@ -62,22 +64,28 @@ My academic interests include:
 </td>
 </tr>
 </table>
+<br>
 
 ---
+
+### 🧩 Projects
+
+| Project | What it is | Links |
+|---|---|---|
+| **AURORALYS** | Led an international team to build an educational project, selected as a **Global Nominee** at the NASA Space Apps Challenge 2026. | [Live demo](https://auroralys-nasa-hackathon.onrender.com/) |
+| **After Midnight** | Text-based detective mystery web game. Read the clues, piece the story together, and solve the case. | [Live demo](https://mharoon49.github.io/After-Midnight/) |
+
+<br>
 
 ## 🛠️ Tech Stack
 
 <div align="center">
 
-### Languages & Web
-
-<img src="https://skillicons.dev/icons?i=c,html,css&theme=dark" alt="Programming Languages and Web Technologies"/>
-
 <br>
 
-### Tools & Platforms
+<img src="https://skillicons.dev/icons?i=c,linux,git,github,vscode&theme=dark" alt="Development Tools and Platforms"/>
 
-<img src="https://skillicons.dev/icons?i=github,vscode,git&theme=dark" alt="Development Tools and Platforms"/>
+<br><br>
 
 </div>
 
