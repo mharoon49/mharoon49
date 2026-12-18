@@ -9,9 +9,6 @@
 <br><br>
 
 
-
-<br>
-
   <!-- Typing SVG dynamically bounded to full width on mobile, max 750px on desktop -->
   <a href="https://git.io/typing-svg">
   <p align="center">
